@@ -31,7 +31,7 @@ p{margin:0 0 14px}.muted{color:var(--muted)}a{color:var(--accent)}
 .case{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px}
 .case dl{margin:0}.case dt{font-weight:600;margin-top:12px}.case dd{margin:2px 0 0;color:var(--muted)}
 .grid{display:grid;gap:14px;grid-template-columns:1fr 1fr}
-figure{margin:0}figure img{width:100%;display:block;border-radius:10px;border:1px solid var(--line)}figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+figure{margin:0}figure img,figure video{width:100%;display:block;border-radius:10px;border:1px solid var(--line)}figcaption{font-size:13px;color:var(--muted);margin-top:6px}
 .note{font-size:14px;padding:12px 14px;border-radius:10px;background:var(--accent-soft)}
 .list{margin:10px 0 0;padding-left:20px}.list li{margin:6px 0}
 .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.skills div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
@@ -51,6 +51,7 @@ footer{padding:48px 0 72px}
   <h2>AI operations · My own system</h2>
   <h3>A multi-agent AI system that runs my day-to-day work</h3>
   <p class="muted">Built on Claude Code. A lead agent plans and hands work to helper agents; a fresh reviewer that never sees the author's reasoning checks each result before it reaches me; rules in code stop what must never happen.</p>
+  <figure style="margin:22px 0 6px"><video src="media/aiops-run.mp4" poster="media/aiops-run-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Re-enactment of one agent run: a lead agent hands a task to a helper, a guard hook blocks an unapproved publish, a blind reviewer catches a wrong fact, the helper fixes it and the lead reports back"></video><figcaption>One run, re-enacted on a demo task (60 s, no sound): lead → helper → blind review → fix → report.</figcaption></figure>
   <div class="nums">
     <div class="num"><b>45</b><span>custom skills: written playbooks for repeat work</span></div>
     <div class="num"><b>33</b><span>automated hooks across 9 events, guarding quality, safety and secrets</span></div>
